@@ -1,0 +1,19 @@
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T01:00:00Z", "endsAt": "2026-12-01T01:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T01:30:00Z", "endsAt": "2026-12-01T01:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T02:00:00Z", "endsAt": "2026-12-01T02:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T02:30:00Z", "endsAt": "2026-12-01T02:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T03:00:00Z", "endsAt": "2026-12-01T03:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T03:30:00Z", "endsAt": "2026-12-01T03:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T04:00:00Z", "endsAt": "2026-12-01T04:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T04:30:00Z", "endsAt": "2026-12-01T04:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T05:00:00Z", "endsAt": "2026-12-01T05:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T05:30:00Z", "endsAt": "2026-12-01T05:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T06:00:00Z", "endsAt": "2026-12-01T06:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T06:30:00Z", "endsAt": "2026-12-01T06:32:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T07:00:00Z", "endsAt": "2026-12-01T07:02:00Z"}
+{"alertname": "HighCPU", "service": "api", "startsAt": "2026-12-01T07:30:00Z", "endsAt": "2026-12-01T07:32:00Z"}
+{"alertname": "PodRestart", "service": "web", "severity": "warning", "startsAt": "2026-12-01T09:00:00Z", "endsAt": "2026-12-01T09:20:00Z"}
+{"alertname": "PodRestart", "service": "web", "severity": "warning", "startsAt": "2026-12-01T15:00:00Z", "endsAt": "2026-12-01T15:20:00Z"}
+{"alertname": "PodRestart", "service": "web", "severity": "warning", "startsAt": "2026-12-01T21:00:00Z", "endsAt": "2026-12-01T21:20:00Z"}
+{"alertname": "PodRestart", "service": "web", "severity": "warning", "startsAt": "2026-12-02T03:00:00Z", "endsAt": "2026-12-02T03:20:00Z"}
+{"alertname": "DBDown", "service": "db", "severity": "critical", "team": "data", "runbook_url": "https://example.com/runbooks/db-down", "startsAt": "2026-12-02T10:00:00Z", "endsAt": "2026-12-02T11:30:00Z"}
