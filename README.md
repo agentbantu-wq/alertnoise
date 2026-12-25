@@ -106,3 +106,20 @@ alerts nobody can act on. The fix starts with evidence: which alerts
 actually interrupt people, how often, and whether anyone wrote down
 what to do about them. That evidence is already sitting in your
 alert history; this tool reads it back to you.
+
+## Citation
+
+If you use alertnoise in your work, please cite it using the metadata in [CITATION.cff](CITATION.cff) — GitHub's "Cite this repository" button uses the same file. Author: Shiva Sampathi.
+
+## Related tools
+
+Part of a small set of deterministic, local-first reliability tools by the same author:
+
+- [sentinel](https://github.com/agentbantu-wq/sentinel) — AI-native on-call and incident response platform; deterministic paging, no LLM in the paging path
+- [logbill](https://github.com/agentbantu-wq/logbill) — find what is inflating your observability bill (logs + metrics audit)
+- [otelguard](https://github.com/agentbantu-wq/otelguard) — audit OpenTelemetry Collector and Prometheus configs for zero-trust telemetry gaps
+- [postmortem-copilot](https://github.com/agentbantu-wq/postmortem-copilot) — turn incident timelines into blameless postmortem drafts, with a deterministic eval gate
+
+## License
+
+MIT — see [LICENSE](LICENSE).
